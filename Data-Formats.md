@@ -1,3 +1,5 @@
+In addition to these formats, a reader exists for mol2 format molecule files. We hope to have a KML shape file format for GIS boundaries ready for primetime in the near future.
+
 ## CSV format
 
 Commas, tabs, and whitespace can all be used as delimiters. CSV files should have a row of headers at the top, this will define the column names in the UnstructuredData format. Each row should be a new point.
