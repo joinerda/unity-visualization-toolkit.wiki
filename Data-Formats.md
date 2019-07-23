@@ -53,4 +53,19 @@ VARIABLE a
 END
 ```
 
+## C2D Format
 
+Structured 2D grids can be uploaded to World of Data using the following format. A single DIMENSION line defines the names of the dependent variables, rows first, columns second. The first row consists of the variable name followed by each column dependent variable value. Each following row starts with the row dependent variable value followed by dependent variable data. The phrase "NEWVAR" can be used to separate multiple variables with the same grid in a single file. Duplicate grid information for additional variables is ignored. Consider the following sample format for z = x + 2y and w = x - 2y. Standard delimiters are allowed, however multiple spaces or spaces following another delimiter will be treated as a single delimiter.
+
+```
+DIMENSION Y X
+z 1 2 3
+1 3 4 5
+2 5 6 7
+3 7 8 9
+NEWVAR
+w  1  2  3
+1 -1  0  1
+2 -3 -2 -1
+3 -5 -4 -3
+```
